@@ -5,7 +5,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/eagle_eye_local
     username: postgres
-    password: "{cipher}b6a31acf316cda241767452449545a3024ff3f8be9ecfc31d33b4d078237d82e"
+    password: "{cipher}6a40e31d529845803d56eb2974919d7e07eb73a8031e1cfed32e1ed7951d39b9"
     driver-class-name: org.postgresql.Driver
 
   jpa:
